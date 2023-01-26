@@ -33,7 +33,7 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 4 | Implementar página de Visualizar Demanda | [#1](https://github.com/ES2-UFPI/AjudaAi/issues/1) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
 9 | Implementar página Minhas Demandas | [#14](https://github.com/ES2-UFPI/AjudaAi/issues/14) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
 3 | Modelar o diagrama ER do Banco de Dados | [#3](https://github.com/ES2-UFPI/AjudaAi/issues/3) | 13 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
-3,4 | Criar o banco de dados | [#4](https://github.com/ES2-UFPI/AjudaAi/issues/4) | 5 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
+3,4 | Criar o banco de dados | [#4](https://github.com/ES2-UFPI/AjudaAi/issues/4) | 5 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[x] </li></ul>
 3,4 | Colocar o banco de dados na nuvem | [#5](https://github.com/ES2-UFPI/AjudaAi/issues/5) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[ ] </li></ul>
 3 | Conectar página cadastrar demandas ao back end | [#6](https://github.com/ES2-UFPI/AjudaAi/issues/6) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11)| 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
 4 | Conectar página listar demandas ao back end | [#15](https://github.com/ES2-UFPI/AjudaAi/issues/15) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) | 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
