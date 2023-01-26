@@ -29,7 +29,7 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -------------|-----------|--------|--------|-------------|-----------
 3 | Implementar página de Cadastrar Demanda | [#7](https://github.com/ES2-UFPI/AjudaAi/issues/7) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
 4 | Implementar página de listar demandas | [#9](https://github.com/ES2-UFPI/AjudaAi/issues/9) | 3 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
-17 | Implementar página inicial do site | [#2](https://github.com/ES2-UFPI/AjudaAi/issues/2) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[ ] </li></ul>
+17 | Implementar página inicial do site | [#2](https://github.com/ES2-UFPI/AjudaAi/issues/2) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[x] </li></ul>
 4 | Implementar página de Visualizar Demanda | [#1](https://github.com/ES2-UFPI/AjudaAi/issues/1) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
 9 | Implementar página Minhas Demandas | [#14](https://github.com/ES2-UFPI/AjudaAi/issues/14) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
 3 | Modelar o diagrama ER do Banco de Dados | [#3](https://github.com/ES2-UFPI/AjudaAi/issues/3) | 13 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
