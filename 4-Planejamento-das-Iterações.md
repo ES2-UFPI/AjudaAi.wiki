@@ -10,9 +10,9 @@ Data | Versão | Descrição | Autor
 Descrição | Valor
 ----------|------
 Data de Início | 24/01/2023
-Data de Término | 03/02/2023
+Data de Término | 02/02/2023
 Total de Pontos | 51
-Duração | 11 Dias
+Duração | 10 Dias
 Líder | [João Victor](https://github.com/jaovctr)
 
 ## Papéis
