@@ -11,7 +11,7 @@ Descrição | Valor
 ----------|------
 Data de Início | 24/01/2023
 Data de Término | 02/02/2023
-Total de Pontos | 51
+Total de Pontos | 54
 Duração | 10 Dias
 Líder | [João Victor](https://github.com/jaovctr)
 
@@ -39,8 +39,7 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 4 | Conectar página listar demandas ao back end | [#15](https://github.com/ES2-UFPI/AjudaAi/issues/15) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) | 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
 4 | Conectar página visualizar demanda ao back end | [#16](https://github.com/ES2-UFPI/AjudaAi/issues/16) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) | 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
 9 | Conectar página minhas demandas ao back end | [#17](https://github.com/ES2-UFPI/AjudaAi/issues/17) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) | 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
-
-
+9 | Povoar o banco manualmente | [#27](https://github.com/ES2-UFPI/AjudaAi/issues/27) | 3 | [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
 ## Avaliação do Desempenho
 Membro | Desempenho | Avaliação
 -------|------------|----------
