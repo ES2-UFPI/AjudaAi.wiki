@@ -51,7 +51,11 @@ Membro | Desempenho | Avaliação
 
 ## Sprint Review
 ### Planejado
-* ... 
+* Página inicial: Apresentação inicial do site ao usuário
+* Cadastrar Demandas: O usuário pode cadastrar as demandas  
+* Listar Demandas: O usuário pode ver todas as demandas cadastradas no site
+* Visualizar Demanda: O usuário pode ver uma demanda específica
+
 
 ### Implementado
 * ...
