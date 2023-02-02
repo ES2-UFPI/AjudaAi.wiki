@@ -58,7 +58,7 @@ Membro | Desempenho | Avaliação
 
 
 ### Implementado
-* Todas as tarefas planejadas foram executadas.
+* A maior parte das tarefas planejadas foram executadas. Tivemos problemas com a parte de cadastro durante a realização da review do back-end para a tela dessa funcionalidade, já que foi apontado conflito, mas ainda não foi identificado a causa.
 
 ## Sprint Retrospective
 ### Problemas
