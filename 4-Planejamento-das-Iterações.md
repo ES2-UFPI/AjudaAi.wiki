@@ -58,14 +58,19 @@ Membro | Desempenho | Avaliação
 
 
 ### Implementado
-* ...
+* Todas as tarefas planejadas foram executadas.
 
 ## Sprint Retrospective
 ### Problemas
-* ... 
+* A dependência da atividade de um membro para a execução do projeto por outro acabava por atrasar o cronograma.
+* A API foi implementada mas não chegou a ser integrada ao back end por conta da sua complexidade no momento, logo a aplicação está funcionando independente dela no momento.
+* O Tempo disponível para a execução das atividades era bem limitado, e a falta de conhecimento da equipe prejudicou ainda mais o andamento por conta da curva de aprendizado, ou seja, tomou-se mais tempo estudando as tecnologias do que implementando-as de fato.
+* Houveram breves confusões quanto aos atributos que os itens deveriam ter, e o banco acabou atrasando por conta disso 
 
 ### Ações
-* ...
+* Aumentar a integração do time diante das dificuldades tecnológicas
+* Procurar diminuir ainda mais a dependência das tarefas entre si
+* Ter um cronograma e uma divisão de tarefas mais organizada a fim de otimizar o tempo da sprint.
 
 ## 2º Iteração
 ## Informações do Sprint
