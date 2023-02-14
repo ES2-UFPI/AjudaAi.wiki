@@ -116,7 +116,9 @@ Membro | Desempenho | Avaliação
 
 ## Sprint Review
 ### Planejado
-* ... 
+* Página de cadastro de usuário: criação de uma página para o cadastro de usuário
+* Fórum: criar o fórum para duvidas gerais e discursões
+* Página de perfil de usuário: criar página tanto do usuário em questão quanto de outros usuários 
 
 ### Implementado
 * ...
