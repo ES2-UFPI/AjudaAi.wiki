@@ -2,7 +2,7 @@
 Data | Versão | Descrição | Autor
 -----|--------|-----------|------
 18/01/2023 | 0.1 | Sprint 1: Planejamento | [João Victor](https://github.com/jaovctr)
-|...|...|...|...|   
+13/02/2023 | 0.2 | Sprint 2: Planejamento | [Anderson Felipe](https://github.com/Andisu07)   
 |...|...|...|...|  
 
 # 1º Iteração
@@ -76,11 +76,11 @@ Membro | Desempenho | Avaliação
 ## Informações do Sprint
 Descrição | Valor
 ----------|------
-Data de Início | 
-Data de Término | 
-Total de Pontos | 
-Duração | 
-Líder | 
+Data de Início | 15/02
+Data de Término | 02/03
+Total de Pontos | 35
+Duração | 14 Dias
+Líder | [Anderson Felipe](https://github.com/Andisu07)
 
 ## Papéis
 Papel | Nome
@@ -94,7 +94,16 @@ Desenvolvedor e Avaliador | [Maria Clara](https://github.com/coelhomca)
 ## História Planejada do Sprint
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -------------|-----------|--------|--------|-------------|-----------
- ...|... |... |... |... |<ul><li>[x] </li></ul>
+ 2 | Cadastro de usuário |... | 3 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
+ 5 | Modelar banco pro fórum |... | 5 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
+ 5 | Implementar banco pra fórum |... | 2 | [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
+ 5 | Subir banco pra fórum |... | 3 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
+ 5 | Listar tópicos do fórum |... | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[ ] </li></ul>
+ 5 | Fazer back da pagina de tópicos |... | 5 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
+ 5 | Exibir tópico do fórum |... | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[ ] </li></ul>
+ 5 | Fazer back de um tópico |... | 5 | [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
+ 10 | Implementar a pagina visualizar perfil de usuário |... | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
+ 10 | Implementar a pagina meu perfil de usuário |... | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
 
 ## Avaliação do Desempenho
 Membro | Desempenho | Avaliação
