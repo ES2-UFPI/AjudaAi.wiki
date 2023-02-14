@@ -94,16 +94,16 @@ Desenvolvedor e Avaliador | [Maria Clara](https://github.com/coelhomca)
 ## História Planejada do Sprint
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -------------|-----------|--------|--------|-------------|-----------
- 2 | Cadastro de usuário |... | 3 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
- 5 | Modelar banco pro fórum |... | 5 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
- 5 | Implementar banco pra fórum |... | 2 | [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
- 5 | Subir banco pra fórum |... | 3 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
- 5 | Listar tópicos do fórum |... | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[ ] </li></ul>
- 5 | Fazer back da pagina de tópicos |... | 5 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
- 5 | Exibir tópico do fórum |... | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[ ] </li></ul>
- 5 | Fazer back de um tópico |... | 5 | [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
- 10 | Implementar a pagina visualizar perfil de usuário |... | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
- 10 | Implementar a pagina meu perfil de usuário |... | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
+ 2 | Cadastro de usuário | [#37](https://github.com/ES2-UFPI/AjudaAi/issues/37) | 3 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
+ 5 | Modelar banco pro fórum | [#38](https://github.com/ES2-UFPI/AjudaAi/issues/38) | 5 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
+ 5 | Implementar banco pra fórum | [#39](https://github.com/ES2-UFPI/AjudaAi/issues/39) | 2 | [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
+ 5 | Subir banco pra fórum | [#40](https://github.com/ES2-UFPI/AjudaAi/issues/40) | 3 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
+ 5 | Listar tópicos do fórum | [#41](https://github.com/ES2-UFPI/AjudaAi/issues/41) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[ ] </li></ul>
+ 5 | Fazer back da pagina de tópicos | [#42](https://github.com/ES2-UFPI/AjudaAi/issues/42) | 5 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
+ 5 | Exibir tópico do fórum | [#43](https://github.com/ES2-UFPI/AjudaAi/issues/43) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[ ] </li></ul>
+ 5 | Fazer back de um tópico | [#44](https://github.com/ES2-UFPI/AjudaAi/issues/44) | 5 | [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
+ 10 | Implementar a pagina visualizar perfil de usuário | [#45](https://github.com/ES2-UFPI/AjudaAi/issues/45) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
+ 10 | Implementar a pagina meu perfil de usuário | [#46](https://github.com/ES2-UFPI/AjudaAi/issues/46) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
 
 ## Avaliação do Desempenho
 Membro | Desempenho | Avaliação
