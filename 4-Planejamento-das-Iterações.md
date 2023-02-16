@@ -94,7 +94,7 @@ Desenvolvedor e Avaliador | [Maria Clara](https://github.com/coelhomca)
 ## História Planejada do Sprint
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -------------|-----------|--------|--------|-------------|-----------
- 2 | Implementar Filtro de busca por demanda | [#37](https://github.com/ES2-UFPI/AjudaAi/issues/37) | 3 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
+ 11 - Buscar por demanda | Implementar Filtro de busca por demanda | [#37](https://github.com/ES2-UFPI/AjudaAi/issues/37) | 3 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
  5 | Modelar banco pro fórum | [#38](https://github.com/ES2-UFPI/AjudaAi/issues/38) | 5 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
  5 | Implementar banco pra fórum | [#39](https://github.com/ES2-UFPI/AjudaAi/issues/39) | 2 | [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
  5 | Subir banco pra fórum | [#40](https://github.com/ES2-UFPI/AjudaAi/issues/40) | 3 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
