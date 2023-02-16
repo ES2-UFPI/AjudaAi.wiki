@@ -27,18 +27,20 @@ Desenvolvedor e Avaliador | [Maria Clara](https://github.com/coelhomca)
 ## História Planejada do Sprint
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -------------|-----------|--------|--------|-------------|-----------
-3 | Implementar página de Cadastrar Demanda | [#7](https://github.com/ES2-UFPI/AjudaAi/issues/7) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[x] </li></ul>
-4 | Implementar página de listar demandas | [#9](https://github.com/ES2-UFPI/AjudaAi/issues/9) | 3 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[x] </li></ul>
+3 - Cadastro de demanda | Implementar página de Cadastrar Demanda | [#7](https://github.com/ES2-UFPI/AjudaAi/issues/7) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[x] </li></ul>
+4 - Aceitação de demanda| Implementar página de listar demandas | [#9](https://github.com/ES2-UFPI/AjudaAi/issues/9) | 3 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[x] </li></ul>
 17 | Implementar página inicial do site | [#2](https://github.com/ES2-UFPI/AjudaAi/issues/2) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[x] </li></ul>
-4 | Implementar página de Visualizar Demanda | [#1](https://github.com/ES2-UFPI/AjudaAi/issues/1) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[x] </li></ul>
-9 | Implementar página Minhas Demandas | [#14](https://github.com/ES2-UFPI/AjudaAi/issues/14) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[x] </li></ul>
-3 | Modelar o diagrama ER do Banco de Dados | [#3](https://github.com/ES2-UFPI/AjudaAi/issues/3) | 13 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[x] </li></ul>
-3,4 | Criar o banco de dados | [#4](https://github.com/ES2-UFPI/AjudaAi/issues/4) | 5 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[x] </li></ul>
-3,4 | Colocar o banco de dados na nuvem | [#5](https://github.com/ES2-UFPI/AjudaAi/issues/5) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[x] </li></ul>
-3 | Conectar página cadastrar demandas ao back end | [#6](https://github.com/ES2-UFPI/AjudaAi/issues/6) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) [#27](https://github.com/ES2-UFPI/AjudaAi/issues/27)| 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
-4 | Conectar página listar demandas ao back end | [#15](https://github.com/ES2-UFPI/AjudaAi/issues/15) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) [#27](https://github.com/ES2-UFPI/AjudaAi/issues/27)| 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
-4 | Conectar página visualizar demanda ao back end | [#16](https://github.com/ES2-UFPI/AjudaAi/issues/16) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) [#27](https://github.com/ES2-UFPI/AjudaAi/issues/27)| 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
-9 | Conectar página minhas demandas ao back end | [#17](https://github.com/ES2-UFPI/AjudaAi/issues/17) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) [#27](https://github.com/ES2-UFPI/AjudaAi/issues/27)| 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
+4 - Aceitação de demanda| Implementar página de Visualizar Demanda | [#1](https://github.com/ES2-UFPI/AjudaAi/issues/1) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[x] </li></ul>
+9 - Cancelar/Deletar demanda| Implementar página Minhas Demandas | [#14](https://github.com/ES2-UFPI/AjudaAi/issues/14) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[x] </li></ul>
+3 - Cadastro de demanda| Modelar o diagrama ER do Banco de Dados | [#3](https://github.com/ES2-UFPI/AjudaAi/issues/3) | 13 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[x] </li></ul>
+3 - Cadastro de demanda 
+4 - Aceitação de demanda| Criar o banco de dados | [#4](https://github.com/ES2-UFPI/AjudaAi/issues/4) | 5 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[x] </li></ul>
+3 - Cadastro de demanda 
+4 - Aceitação de demanda| Colocar o banco de dados na nuvem | [#5](https://github.com/ES2-UFPI/AjudaAi/issues/5) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[x] </li></ul>
+3 - Cadastro de demanda | Conectar página cadastrar demandas ao back end | [#6](https://github.com/ES2-UFPI/AjudaAi/issues/6) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) [#27](https://github.com/ES2-UFPI/AjudaAi/issues/27)| 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
+4 - Aceitação de demanda| Conectar página listar demandas ao back end | [#15](https://github.com/ES2-UFPI/AjudaAi/issues/15) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) [#27](https://github.com/ES2-UFPI/AjudaAi/issues/27)| 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
+4 - Aceitação de demanda| Conectar página visualizar demanda ao back end | [#16](https://github.com/ES2-UFPI/AjudaAi/issues/16) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) [#27](https://github.com/ES2-UFPI/AjudaAi/issues/27)| 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
+9 - Cancelar/Deletar demanda| Conectar página minhas demandas ao back end | [#17](https://github.com/ES2-UFPI/AjudaAi/issues/17) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) [#27](https://github.com/ES2-UFPI/AjudaAi/issues/27)| 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
 
 ## Avaliação do Desempenho
 Membro | Desempenho | Avaliação
