@@ -35,7 +35,7 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 3 - Cadastro de demanda| Modelar o diagrama ER do Banco de Dados | [#3](https://github.com/ES2-UFPI/AjudaAi/issues/3) | 13 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[x] </li></ul>
 3 - Cadastro de demanda, 4 - Aceitação de demanda| Criar o banco de dados | [#4](https://github.com/ES2-UFPI/AjudaAi/issues/4) | 5 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[x] </li></ul>
 3 - Cadastro de demanda, 4 - Aceitação de demanda| Colocar o banco de dados na nuvem | [#5](https://github.com/ES2-UFPI/AjudaAi/issues/5) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[x] </li></ul>
-3 - Cadastro de demanda | Conectar página cadastrar demandas ao back end | [#6](https://github.com/ES2-UFPI/AjudaAi/issues/6) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) [#27](https://github.com/ES2-UFPI/AjudaAi/issues/27)| 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
+3 - Cadastro de demanda | Conectar página cadastrar demandas ao back end | [#6](https://github.com/ES2-UFPI/AjudaAi/issues/6) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) [#27](https://github.com/ES2-UFPI/AjudaAi/issues/27)| 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
 4 - Aceitação de demanda| Conectar página listar demandas ao back end | [#15](https://github.com/ES2-UFPI/AjudaAi/issues/15) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) [#27](https://github.com/ES2-UFPI/AjudaAi/issues/27)| 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
 4 - Aceitação de demanda| Conectar página visualizar demanda ao back end | [#16](https://github.com/ES2-UFPI/AjudaAi/issues/16) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) [#27](https://github.com/ES2-UFPI/AjudaAi/issues/27)| 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
 9 - Cancelar/Deletar demanda| Conectar página minhas demandas ao back end | [#17](https://github.com/ES2-UFPI/AjudaAi/issues/17) [#8](https://github.com/ES2-UFPI/AjudaAi/issues/8) [#11](https://github.com/ES2-UFPI/AjudaAi/issues/11) [#27](https://github.com/ES2-UFPI/AjudaAi/issues/27)| 5 | [Francisco Caio](https://github.com/caiofeitosa7)<br> [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
@@ -94,25 +94,25 @@ Desenvolvedor e Avaliador | [Maria Clara](https://github.com/coelhomca)
 ## História Planejada do Sprint
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -------------|-----------|--------|--------|-------------|-----------
- 11 - Buscar por demanda | Implementar Filtro de busca por demanda | [#37](https://github.com/ES2-UFPI/AjudaAi/issues/37) | 3 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
- 5 - Controle do fórum| Modelar banco pro fórum | [#38](https://github.com/ES2-UFPI/AjudaAi/issues/38) | 5 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
- 5 - Controle do fórum| Implementar banco pra fórum | [#39](https://github.com/ES2-UFPI/AjudaAi/issues/39) | 2 | [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
- 5 - Controle do fórum| Subir banco pra fórum | [#40](https://github.com/ES2-UFPI/AjudaAi/issues/40) | 3 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
- 5 - Controle do fórum| Listar tópicos do fórum | [#41](https://github.com/ES2-UFPI/AjudaAi/issues/41) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[ ] </li></ul>
+ 11 - Buscar por demanda | Implementar Filtro de busca por demanda | [#37](https://github.com/ES2-UFPI/AjudaAi/issues/37) | 3 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[x] </li></ul>
+ 5 - Controle do fórum| Modelar banco pro fórum | [#38](https://github.com/ES2-UFPI/AjudaAi/issues/38) | 5 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[x] </li></ul>
+ 5 - Controle do fórum| Implementar banco pra fórum | [#39](https://github.com/ES2-UFPI/AjudaAi/issues/39) | 2 | [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
+ 5 - Controle do fórum| Subir banco pra fórum | [#40](https://github.com/ES2-UFPI/AjudaAi/issues/40) | 3 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[x] </li></ul>
+ 5 - Controle do fórum| Listar tópicos do fórum | [#41](https://github.com/ES2-UFPI/AjudaAi/issues/41) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[x] </li></ul>
  5 - Controle do fórum| Fazer back da pagina de tópicos | [#42](https://github.com/ES2-UFPI/AjudaAi/issues/42) | 5 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
- 5 - Controle do fórum| Exibir tópico do fórum | [#43](https://github.com/ES2-UFPI/AjudaAi/issues/43) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[ ] </li></ul>
+ 5 - Controle do fórum| Exibir tópico do fórum | [#43](https://github.com/ES2-UFPI/AjudaAi/issues/43) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[x] </li></ul>
  5 - Controle do fórum| Fazer back de um tópico | [#44](https://github.com/ES2-UFPI/AjudaAi/issues/44) | 5 | [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
- 10 - Perfil de usuário| Implementar a pagina visualizar perfil de usuário | [#45](https://github.com/ES2-UFPI/AjudaAi/issues/45) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
- 10 - Perfil de usuário| Implementar a pagina meu perfil de usuário | [#46](https://github.com/ES2-UFPI/AjudaAi/issues/46) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
+ 10 - Perfil de usuário| Implementar a pagina visualizar perfil de usuário | [#45](https://github.com/ES2-UFPI/AjudaAi/issues/45) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[x] </li></ul>
+ 5 - Controle do fórum| Incrementar a API para atender os serviços de Fórum | [#64](https://github.com/ES2-UFPI/AjudaAi/issues/64) | 5 | [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
 
 ## Avaliação do Desempenho
 Membro | Desempenho | Avaliação
 -------|------------|----------
-[Ana Letícia](https://github.com/Let0210) |...|... 
-[Anderson Felipe](https://github.com/Andisu07) |...|...
-[Francisco Caio](https://github.com/caiofeitosa7) |...|... 
-[João Victor](https://github.com/jaovctr) |...|... 
-[Maria Clara](https://github.com/coelhomca) |...|... 
+[Ana Letícia](https://github.com/Let0210) |Executou com êxito as atividades propostas.|1.0 
+[Anderson Felipe](https://github.com/Andisu07) |Executou com êxito as atividades propostas.|1.0 
+[Francisco Caio](https://github.com/caiofeitosa7) |Executou com êxito as atividades propostas.|1.0  
+[João Victor](https://github.com/jaovctr) |Executou com êxito as atividades propostas.|1.0  
+[Maria Clara](https://github.com/coelhomca) |Executou com êxito as atividades propostas.|1.0  
 
 ## Sprint Review
 ### Planejado
@@ -121,14 +121,21 @@ Membro | Desempenho | Avaliação
 * Filtro de demanda: Criar filtros para a busca por demandas
 
 ### Implementado
-* ...
+* A maior parte das tarefas planejadas foram executadas. Tivemos problemas com a parte do back-end para algumas funcionalidades.
+* Grande maioria das telas planejadas já estão trabalhadas restando apenas alguns ajustes.
 
 ## Sprint Retrospective
 ### Problemas
-* ... 
+* Continuamos com algumas dependências de atividade de um membro para a execução de outras atividades de outros membros, mas foi apenas inicialmente.
+* Conectar o front-end com o back-end ainda é um desafio a ser mais trabalhado.
+* Algumas tarefas são restrita a um mesmo membro pela falta de conhecimento/experiência com algumas ferramentas dos demais.
+
 
 ### Ações
-* ...
+* Aumentar a integração do time diante das dificuldades tecnológicas
+* Procurar diminuir ainda mais a dependência das tarefas entre si
+* Procurar diminuir a sobrecarga de atividades a um mesmo membro
+* Aumentar o conhecimento dos membros sobre as ferramentas de trabalho para ficar mais flexível na divisão das atividades
 
 ## 3º Iteração 
 ## Informações do Sprint
