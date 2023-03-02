@@ -99,9 +99,9 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
  5 - Controle do fórum| Implementar banco pra fórum | [#39](https://github.com/ES2-UFPI/AjudaAi/issues/39) | 2 | [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
  5 - Controle do fórum| Subir banco pra fórum | [#40](https://github.com/ES2-UFPI/AjudaAi/issues/40) | 3 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[x] </li></ul>
  5 - Controle do fórum| Listar tópicos do fórum | [#41](https://github.com/ES2-UFPI/AjudaAi/issues/41) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[x] </li></ul>
- 5 - Controle do fórum| Fazer back da pagina de tópicos | [#42](https://github.com/ES2-UFPI/AjudaAi/issues/42) | 5 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[x] </li></ul>
+ 5 - Controle do fórum| Fazer back da pagina de tópicos | [#42](https://github.com/ES2-UFPI/AjudaAi/issues/42) | 5 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
  5 - Controle do fórum| Exibir tópico do fórum | [#43](https://github.com/ES2-UFPI/AjudaAi/issues/43) | 3 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[x] </li></ul>
- 5 - Controle do fórum| Fazer back de um tópico | [#44](https://github.com/ES2-UFPI/AjudaAi/issues/44) | 5 | [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
+ 5 - Controle do fórum| Fazer back de um tópico | [#44](https://github.com/ES2-UFPI/AjudaAi/issues/44) | 5 | [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
  10 - Perfil de usuário| Implementar a pagina visualizar perfil de usuário | [#45](https://github.com/ES2-UFPI/AjudaAi/issues/45) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[x] </li></ul>
  5 - Controle do fórum| Incrementar a API para atender os serviços de Fórum | [#64](https://github.com/ES2-UFPI/AjudaAi/issues/64) | 5 | [João Victor](https://github.com/jaovctr) |<ul><li>[x] </li></ul>
 
@@ -142,7 +142,7 @@ Descrição do Teste | Desenvolvedor(a) | Teste | Issue Relacionada
 -------------------|---------------|-------|------------------
 Preenchimento de dados na tela de cadastrar uma dúvida |[Ana Letícia](https://github.com/Let0210)|[PreencherDuvida](https://github.com/ES2-UFPI/AjudaAi/blob/dev/templates/tests/PreencherDuvida.py) | [#78](https://github.com/ES2-UFPI/AjudaAi/issues/37)
 Retornar Usuário |[João Victor](https://github.com/jaovctr)|[GetUsuario](https://github.com/ES2-UFPI/AjudaAi/blob/dev/API/AjudaAiAPI/Testes/GetUsuario.json) | [#77](https://github.com/ES2-UFPI/AjudaAi/issues/77)
-
+Teste Cadastro de Demanda |[Maria Clara](https://github.com/coelhomca)|[GetUsuario](https://github.com/ES2-UFPI/AjudaAi/blob/main/templates/tests/teste-cadastro-demanda.side) | [#79](https://github.com/ES2-UFPI/AjudaAi/issues/79)
 ## 3º Iteração 
 ## Informações do Sprint
 Descrição | Valor
