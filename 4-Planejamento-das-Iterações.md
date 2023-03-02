@@ -137,7 +137,7 @@ Membro | Desempenho | Avaliação
 * Procurar diminuir a sobrecarga de atividades a um mesmo membro
 * Aumentar o conhecimento dos membros sobre as ferramentas de trabalho para ficar mais flexível na divisão das atividades
 
-##Testes
+### Testes
 Descrição do Teste | Desenvolvedor(a) | Teste | Issue Relacionada
 -------------------|---------------|-------|------------------
 Preenchimento de dados na tela de cadastrar uma dúvida | Ana Letícia|https://github.com/ES2-UFPI/AjudaAi/blob/dev/templates/tests/Teste%20para%20CadastrarDuvida.html.side | [#78](https://github.com/ES2-UFPI/AjudaAi/issues/37)
