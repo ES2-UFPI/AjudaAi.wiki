@@ -142,7 +142,7 @@ Descrição do Teste | Desenvolvedor(a) | Teste | Issue Relacionada
 -------------------|---------------|-------|------------------
 Preenchimento de dados na tela de cadastrar uma dúvida |[Ana Letícia](https://github.com/Let0210)|[PreencherDuvida](https://github.com/ES2-UFPI/AjudaAi/blob/dev/templates/tests/PreencherDuvida.py) | [#78](https://github.com/ES2-UFPI/AjudaAi/issues/37)
 Retornar Usuário |[João Victor](https://github.com/jaovctr)|[GetUsuario](https://github.com/ES2-UFPI/AjudaAi/blob/dev/API/AjudaAiAPI/Testes/GetUsuario.json) | [#77](https://github.com/ES2-UFPI/AjudaAi/issues/77)
-Teste Cadastro de Demanda |[Maria Clara](https://github.com/coelhomca)|[GetUsuario](https://github.com/ES2-UFPI/AjudaAi/blob/main/templates/tests/teste-cadastro-demanda.side) | [#79](https://github.com/ES2-UFPI/AjudaAi/issues/79)
+
 ## 3º Iteração 
 ## Informações do Sprint
 Descrição | Valor
