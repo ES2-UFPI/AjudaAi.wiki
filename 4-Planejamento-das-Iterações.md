@@ -140,7 +140,7 @@ Membro | Desempenho | Avaliação
 ### Testes
 Descrição do Teste | Desenvolvedor(a) | Teste | Issue Relacionada
 -------------------|---------------|-------|------------------
-Preenchimento de dados na tela de cadastrar uma dúvida | Ana Letícia|https://github.com/ES2-UFPI/AjudaAi/blob/dev/templates/tests/Teste%20para%20CadastrarDuvida.html.side | [#78](https://github.com/ES2-UFPI/AjudaAi/issues/37)
+Preenchimento de dados na tela de cadastrar uma dúvida | Ana Letícia|[CadastrarDuvida](https://github.com/ES2-UFPI/AjudaAi/blob/dev/templates/tests/Teste%20para%20CadastrarDuvida.html.side) | [#78](https://github.com/ES2-UFPI/AjudaAi/issues/37)
 
 ## 3º Iteração 
 ## Informações do Sprint
