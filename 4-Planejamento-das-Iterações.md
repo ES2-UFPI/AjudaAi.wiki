@@ -149,11 +149,11 @@ Retornar Usuário |[João Victor](https://github.com/jaovctr)|[GetUsuario](https
 ## Informações do Sprint
 Descrição | Valor
 ----------|------
-Data de Início | 
-Data de Término | 
-Total de Pontos | 
-Duração | 
-Líder | 
+Data de Início | 16/03/2023
+Data de Término | 27/03/2023
+Total de Pontos | 40
+Duração | 12 dias
+Líder | [Ana Letícia](https://github.com/Let0210)
 
 ## Papéis
 Papel | Nome
@@ -167,7 +167,18 @@ Desenvolvedor e Avaliador | [Maria Clara](https://github.com/coelhomca)
 ## História Planejada do Sprint
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -------------|-----------|--------|--------|-------------|-----------
- ...|... |... |... |... |<ul><li>[x] </li></ul>
+ 7 - Chat privado | Visual da tela de conversa | [#91](https://github.com/ES2-UFPI/AjudaAi/issues/91) | 2 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[ ] </li></ul>
+ 7 - Chat privado| Back-end da tela do chat | [#92](https://github.com/ES2-UFPI/AjudaAi/issues/92) | 9 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
+ 13 - Avaliação| Implementar a parte visual da avaliação no perfil do usuário | [#93](https://github.com/ES2-UFPI/AjudaAi/issues/93) | 2 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
+ 4 - Aceitação de demandas| Parte visual da aceitação de demandas | [#94](https://github.com/ES2-UFPI/AjudaAi/issues/94) | 3 | [Maria Clara](https://github.com/coelhomca) |<ul><li>[ ] </li></ul>
+ 14 - Ranqueamento| Visual da tela de rank | [#95](https://github.com/ES2-UFPI/AjudaAi/issues/95) | 5 | [Ana Letícia](https://github.com/Let0210) |<ul><li>[ ] </li></ul>
+ 14 - Ranqueamento| Back-end da tela de rank | [#96](https://github.com/ES2-UFPI/AjudaAi/issues/96) | 3 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
+ 13 - Avaliação e 14- Ranqueamento| Modelar o banco de dados para o rank e avaliação | [#97](https://github.com/ES2-UFPI/AjudaAi/issues/97) | 2 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
+ 14 - Ranqueamento| Implementar o banco para o rank| [#98](https://github.com/ES2-UFPI/AjudaAi/issues/98) | 2 | [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
+ 14 - Ranqueamento| Colocar o banco atualizado na nuvem| [#99](https://github.com/ES2-UFPI/AjudaAi/issues/99) | 3 | [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
+ 15 - Estatísticas | Construir o corpo dos e-mails com dados estatísticos para as coordenações dos cursos | [#100](https://github.com/ES2-UFPI/AjudaAi/issues/100) | 3 | [Anderson Felipe](https://github.com/Andisu07) |<ul><li>[ ] </li></ul>
+ 15 - Estatísticas | Back-end do envio de e-mails | [#101](https://github.com/ES2-UFPI/AjudaAi/issues/101) | 3 | [Francisco Caio](https://github.com/caiofeitosa7) |<ul><li>[ ] </li></ul>
+ 18 - API | Atualizar API | [#102](https://github.com/ES2-UFPI/AjudaAi/issues/102) | 3 | [João Victor](https://github.com/jaovctr) |<ul><li>[ ] </li></ul>
 
 ## Avaliação do Desempenho
 Membro | Desempenho | Avaliação
@@ -180,7 +191,9 @@ Membro | Desempenho | Avaliação
 
 ## Sprint Review
 ### Planejado
-* ... 
+* Chat privado: criar o ambiente de interação mais reservado entre quem pede ajuda e quem oferece.
+* Sistema de Ranqueamento: apresentar a página que mostra a posição dos usuário conforme a avaliação presente em seu perfil.
+* Dados Estatísticos para as coordenações dos cursos: emissão de informações que podem ajudar a melhorar o ensino dentro dos próprios cursos.
 
 ### Implementado
 * ...
