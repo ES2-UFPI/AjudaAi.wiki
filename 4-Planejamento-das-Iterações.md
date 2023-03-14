@@ -3,7 +3,7 @@ Data | Versão | Descrição | Autor
 -----|--------|-----------|------
 18/01/2023 | 0.1 | Sprint 1: Planejamento | [João Victor](https://github.com/jaovctr)
 13/02/2023 | 0.2 | Sprint 2: Planejamento | [Anderson Felipe](https://github.com/Andisu07)   
-|...|...|...|...|  
+16/03/2023| 0.3 | Sprint 3: Planejamento | [Ana Letícia](https://github.com/Let0210) 
 
 # 1º Iteração
 ## Informações do Sprint
